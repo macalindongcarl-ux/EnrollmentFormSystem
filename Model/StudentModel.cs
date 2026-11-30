@@ -16,7 +16,7 @@ namespace Model
         public string Email { get; set; }
         public string GuardianName { get; set; }
         public string GuardianContact { get; set; }
-        public bool IsActive { get; set; }
+        public bool IsActive { get; set; } 
         public DateTime DateCreated { get; set; }
 
         public string FullName

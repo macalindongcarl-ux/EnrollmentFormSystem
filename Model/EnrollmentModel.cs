@@ -7,7 +7,7 @@ namespace Model
         public int EnrollmentID { get; set; }
         public int StudentID { get; set; }
         public string StudentNumber { get; set; }
-        public string StudentName { get; set; }
+        public string StudentName { get; set; } 
         public int GradeLevelID { get; set; }
         public string GradeLevelName { get; set; }
         public int SectionID { get; set; }

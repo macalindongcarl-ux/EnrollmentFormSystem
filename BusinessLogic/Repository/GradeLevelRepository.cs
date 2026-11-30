@@ -6,7 +6,7 @@ using Model;
 
 namespace BusinessLogic.Repository
 {
-    public class GradeLevelRepository
+    public class GradeLevelRepository 
     {
         public List<GradeLevelModel> GetAll(bool includeInactive)
         {

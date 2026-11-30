@@ -23,7 +23,7 @@ namespace UI
 
             InitializeIconPaths();
         }
-
+         
         private void InitializeIconPaths()
         {
             string baseDirectory = AppDomain.CurrentDomain.BaseDirectory;

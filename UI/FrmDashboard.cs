@@ -12,7 +12,7 @@ namespace UI
     {
         private readonly UserModel _currentUser;
         private readonly StudentController _studentController;
-        private readonly EnrollmentController _enrollmentController;
+        private readonly EnrollmentController _enrollmentController; 
         private readonly SectionController _sectionController;
         private readonly PaymentController _paymentController;
 

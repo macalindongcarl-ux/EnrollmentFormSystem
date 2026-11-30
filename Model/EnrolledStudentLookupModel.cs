@@ -8,7 +8,7 @@ namespace Model
         public int StudentID { get; set; }
         public string StudentNumber { get; set; }
         public string StudentName { get; set; }
-        public string GradeLevelName { get; set; }
+        public string GradeLevelName { get; set; } 
         public decimal DefaultTuitionFee { get; set; }
         public decimal DefaultMiscellaneousFee { get; set; }
         public string SectionName { get; set; }

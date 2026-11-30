@@ -8,7 +8,7 @@ namespace BusinessLogic.Repository
 {
     public class AssessmentRepository
     {
-        public List<AssessmentModel> GetAll(bool includeInactive, string searchTerm = null)
+        public List<AssessmentModel> GetAll(bool includeInactive, string searchTerm = null) 
         {
             var list = new List<AssessmentModel>();
 

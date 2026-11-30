@@ -13,7 +13,7 @@ INSERT INTO @SeedUsers ([Username], [Password], [Role], [IsActive]) VALUES
 MERGE INTO [dbo].[Users] AS Target
 USING @SeedUsers AS Source
 ON (Target.[Username] = Source.[Username])
-
+ 
 WHEN MATCHED THEN
     UPDATE SET 
         Target.[Role] = Source.[Role],

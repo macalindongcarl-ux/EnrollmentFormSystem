@@ -9,7 +9,7 @@ namespace Model
         public int GradeLevelID { get; set; }
         public string GradeLevelName { get; set; }
         public string SchoolYear { get; set; }
-        public string Adviser { get; set; }
+        public string Adviser { get; set; } 
         public int? MaxCapacity { get; set; }
         public bool IsActive { get; set; }
         public DateTime DateCreated { get; set; }

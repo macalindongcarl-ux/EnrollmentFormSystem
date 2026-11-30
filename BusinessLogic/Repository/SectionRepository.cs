@@ -7,7 +7,7 @@ using Model;
 namespace BusinessLogic.Repository
 {
     public class SectionRepository
-    {
+    { 
         public List<SectionModel> GetAll(bool includeInactive)
         {
             var list = new List<SectionModel>();

@@ -8,4 +8,4 @@
         public decimal MiscellaneousFee { get; set; }
         public bool IsActive { get; set; }
     }
-}
+} 

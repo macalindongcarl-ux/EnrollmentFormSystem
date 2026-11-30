@@ -16,7 +16,7 @@ namespace UI
         private readonly GradeLevelController _gradeLevelController;
 
         private List<StudentModel> _activeStudents = new List<StudentModel>();
-        private int _selectedEnrollmentId = 0;
+        private int _selectedEnrollmentId = 0; 
         private int _selectedStudentId = 0;
         private bool _isSelectingStudent = false;
 

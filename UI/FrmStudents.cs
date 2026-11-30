@@ -24,7 +24,7 @@ namespace UI
             _studentController = new StudentController();
 
             lblWelcome.Text = $"Welcome, {_currentUser.Username} ({_currentUser.Role})! Manage, register, and update student records.";
-            cboGender.SelectedIndex = 0;
+            cboGender.SelectedIndex = 0; 
         }
 
         private void FrmStudents_Load(object sender, EventArgs e)

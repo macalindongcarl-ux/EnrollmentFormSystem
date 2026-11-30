@@ -13,7 +13,7 @@ namespace UI
         private readonly UserModel _currentUser;
         private readonly AssessmentController _assessmentController;
 
-        private List<EnrolledStudentLookupModel> _enrolledStudents = new List<EnrolledStudentLookupModel>();
+        private List<EnrolledStudentLookupModel> _enrolledStudents = new List <EnrolledStudentLookupModel>();
         private int _selectedAssessmentId = 0;
         private int _selectedEnrollmentId = 0;
         private bool _isSelectingStudent = false;
