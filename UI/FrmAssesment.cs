@@ -10,11 +10,11 @@ namespace UI
 {
     public partial class FrmAssesment : Form
     {
-        private readonly UserModel _currentUser;
-        private readonly AssessmentController _assessmentController;
+        private readonly UserModel _currentUser; 
+        private readonly AssessmentController _assessmentController; 
 
         private List<EnrolledStudentLookupModel> _enrolledStudents = new List<EnrolledStudentLookupModel>();
-        private int _selectedAssessmentId = 0;
+        private int _selectedAssessmentId = 0; 
         private int _selectedEnrollmentId = 0;
         private bool _isSelectingStudent = false;
 
