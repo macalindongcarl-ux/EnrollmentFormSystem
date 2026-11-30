@@ -17,7 +17,7 @@ namespace UI
         private int _selectedAssessmentId = 0;
         private int _selectedPaymentId = 0;
         private decimal _currentRemainingBalance = 0m;
-        private bool _isSelectingStudent = false;
+        private bool _isSelectingStudent = false; 
 
         private bool IsAdmin =>
             _currentUser != null &&

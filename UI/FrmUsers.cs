@@ -20,7 +20,7 @@ namespace UI
         private bool IsAdmin =>
             _currentUser != null &&
             _currentUser.Role.Equals("Admin", StringComparison.OrdinalIgnoreCase);
-
+         
         public FrmUsers(UserModel userModel)
         {
             InitializeComponent();

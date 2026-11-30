@@ -6,6 +6,6 @@ namespace BusinessLogic.Repository
 {
     public static class DatabaseConfig
     {
-        public static string ConnectionString { get; } = @"Server=.\SQLEXPRESS;Database=EnrollmentDB;Trusted_Connection=True;TrustServerCertificate=True;";
+        public static string ConnectionString { get; } = @"Server= ;Database=EnrollmentDB;Trusted_Connection=True;TrustServerCertificate=True;";
     }
 }

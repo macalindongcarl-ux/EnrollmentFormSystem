@@ -5,7 +5,7 @@ using System.Data.SqlClient;
 using Model;
 
 namespace BusinessLogic.Repository
-{
+{ 
     public class UserRepository
     {
         public List<UserModel> GetAll(bool includeInactive = true, string searchTerm = null)

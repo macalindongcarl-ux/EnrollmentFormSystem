@@ -9,7 +9,7 @@ namespace Model
         public string ReceiptNumber { get; set; }
         public string StudentNumber { get; set; }
         public string StudentName { get; set; }
-        public string GradeLevelName { get; set; }
+        public string GradeLevelName { get; set; } 
         public string SectionName { get; set; }
         public string SchoolYear { get; set; }
         public decimal AmountPaid { get; set; }

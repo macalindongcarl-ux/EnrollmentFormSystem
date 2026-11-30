@@ -19,7 +19,7 @@ namespace UI
         private bool _isInitializing = true;
 
         private bool IsAdmin =>
-            _currentUser != null &&
+            _currentUser != null && 
             _currentUser.Role.Equals("Admin", StringComparison.OrdinalIgnoreCase);
 
         public FrmPaymentHistory(UserModel userModel)

@@ -18,7 +18,7 @@ namespace UI
             childForm.Dock = DockStyle.Fill;
             mainpanel.Controls.Add(childForm);
             mainpanel.Tag = childForm;
-            childForm.Show();
+            childForm.Show(); 
         }
 
         private void MainForm_Load(object sender, EventArgs e)
