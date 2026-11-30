@@ -10,7 +10,7 @@ namespace Model
         public string SchoolYear { get; set; }
         public string Adviser { get; set; }
         public int? MaxCapacity { get; set; }
-        public int CurrentEnrolled { get; set; }
+        public int CurrentEnrolled { get; set; } 
 
         public string DisplayLabel
         {

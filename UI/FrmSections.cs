@@ -23,7 +23,7 @@ namespace UI
         public FrmSections(UserModel userModel)
         {
             InitializeComponent();
-            _currentUser = userModel;
+            _currentUser = userModel; 
             _gradeLevelController = new GradeLevelController();
             _sectionController = new SectionController();
 

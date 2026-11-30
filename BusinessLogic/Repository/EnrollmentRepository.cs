@@ -6,7 +6,7 @@ using Model;
 
 namespace BusinessLogic.Repository
 {
-    public class EnrollmentRepository
+    public class EnrollmentRepository 
     {
         public List<EnrollmentModel> GetAll(bool includeInactive, string searchTerm = null)
         {

@@ -15,7 +15,7 @@ namespace UI
     {
         private readonly UserModel _currentUser;
         private readonly EnrollmentController _enrollmentController;
-        private readonly GradeLevelController _gradeLevelController;
+        private readonly GradeLevelController _gradeLevelController; 
         private readonly SectionController _sectionController;
 
         private List<EnrollmentModel> _allEnrollments = new List<EnrollmentModel>();
@@ -458,5 +458,6 @@ namespace UI
             g.DrawString($"Total Students Listed: {_filteredRoster.Count}", headerFont, Brushes.Black, left, y);
             e.HasMorePages = false;
         }
+
     }
 }

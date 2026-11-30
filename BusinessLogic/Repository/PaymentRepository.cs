@@ -6,7 +6,7 @@ using Model;
 
 namespace BusinessLogic.Repository
 {
-    public class PaymentRepository
+    public class PaymentRepository 
     {
         public List<AssessedAccountModel> GetAssessedAccounts()
         {
