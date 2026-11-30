@@ -458,5 +458,6 @@ namespace UI
             g.DrawString($"Total Students Listed: {_filteredRoster.Count}", headerFont, Brushes.Black, left, y);
             e.HasMorePages = false;
         }
+
     }
 }

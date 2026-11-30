@@ -62,11 +62,11 @@
             flowLayoutPanel1.Controls.Add(btnUsers);
             flowLayoutPanel1.Controls.Add(btnSections);
             flowLayoutPanel1.Controls.Add(btnStudent);
-            flowLayoutPanel1.Controls.Add(btnEnrollment);
             flowLayoutPanel1.Controls.Add(btnAssement);
-            flowLayoutPanel1.Controls.Add(btnaccountsearch);
+            flowLayoutPanel1.Controls.Add(btnEnrollment);
             flowLayoutPanel1.Controls.Add(btnPayment);
             flowLayoutPanel1.Controls.Add(btnPaymentHistory);
+            flowLayoutPanel1.Controls.Add(btnaccountsearch);
             flowLayoutPanel1.Controls.Add(btnreports);
             flowLayoutPanel1.Controls.Add(btnLogOut);
             flowLayoutPanel1.Dock = DockStyle.Fill;
@@ -93,39 +93,39 @@
             // btnUsers
             // 
             btnUsers.BackColor = SystemColors.GradientActiveCaption;
-            btnUsers.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold);
+            btnUsers.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnUsers.Location = new Point(0, 97);
             btnUsers.Margin = new Padding(0, 0, 0, 8);
             btnUsers.Name = "btnUsers";
             btnUsers.Size = new Size(334, 89);
             btnUsers.TabIndex = 1;
-            btnUsers.Text = "Users";
+            btnUsers.Text = "Users Management";
             btnUsers.UseVisualStyleBackColor = false;
             btnUsers.Click += btnUsers_Click;
             // 
             // btnSections
             // 
             btnSections.BackColor = SystemColors.GradientActiveCaption;
-            btnSections.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold);
+            btnSections.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnSections.Location = new Point(0, 194);
             btnSections.Margin = new Padding(0, 0, 0, 8);
             btnSections.Name = "btnSections";
             btnSections.Size = new Size(334, 89);
             btnSections.TabIndex = 9;
-            btnSections.Text = "Sections";
+            btnSections.Text = "Sections Management";
             btnSections.UseVisualStyleBackColor = false;
             btnSections.Click += btnSections_Click;
             // 
             // btnStudent
             // 
             btnStudent.BackColor = SystemColors.GradientActiveCaption;
-            btnStudent.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold);
+            btnStudent.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnStudent.Location = new Point(0, 291);
             btnStudent.Margin = new Padding(0, 0, 0, 8);
             btnStudent.Name = "btnStudent";
             btnStudent.Size = new Size(334, 89);
             btnStudent.TabIndex = 2;
-            btnStudent.Text = "Student";
+            btnStudent.Text = "Student Management";
             btnStudent.UseVisualStyleBackColor = false;
             btnStudent.Click += btnStudent_Click;
             // 
@@ -133,7 +133,7 @@
             // 
             btnEnrollment.BackColor = SystemColors.GradientActiveCaption;
             btnEnrollment.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold);
-            btnEnrollment.Location = new Point(0, 388);
+            btnEnrollment.Location = new Point(0, 485);
             btnEnrollment.Margin = new Padding(0, 0, 0, 8);
             btnEnrollment.Name = "btnEnrollment";
             btnEnrollment.Size = new Size(334, 89);
@@ -146,7 +146,7 @@
             // 
             btnAssement.BackColor = SystemColors.GradientActiveCaption;
             btnAssement.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold);
-            btnAssement.Location = new Point(0, 485);
+            btnAssement.Location = new Point(0, 388);
             btnAssement.Margin = new Padding(0, 0, 0, 8);
             btnAssement.Name = "btnAssement";
             btnAssement.Size = new Size(334, 89);
@@ -159,7 +159,7 @@
             // 
             btnaccountsearch.BackColor = SystemColors.GradientActiveCaption;
             btnaccountsearch.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold);
-            btnaccountsearch.Location = new Point(0, 582);
+            btnaccountsearch.Location = new Point(0, 776);
             btnaccountsearch.Margin = new Padding(0, 0, 0, 8);
             btnaccountsearch.Name = "btnaccountsearch";
             btnaccountsearch.Size = new Size(334, 89);
@@ -172,7 +172,7 @@
             // 
             btnPayment.BackColor = SystemColors.GradientActiveCaption;
             btnPayment.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold);
-            btnPayment.Location = new Point(0, 679);
+            btnPayment.Location = new Point(0, 582);
             btnPayment.Margin = new Padding(0, 0, 0, 8);
             btnPayment.Name = "btnPayment";
             btnPayment.Size = new Size(334, 89);
@@ -185,7 +185,7 @@
             // 
             btnPaymentHistory.BackColor = SystemColors.GradientActiveCaption;
             btnPaymentHistory.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold);
-            btnPaymentHistory.Location = new Point(0, 776);
+            btnPaymentHistory.Location = new Point(0, 679);
             btnPaymentHistory.Margin = new Padding(0, 0, 0, 8);
             btnPaymentHistory.Name = "btnPaymentHistory";
             btnPaymentHistory.Size = new Size(334, 89);

@@ -482,5 +482,50 @@ namespace UI
             txtTotalAmount.Text = "0.00";
             dgvAssessments.ClearSelection();
         }
+        private bool AreAllRequirementsComplete()
+        {
+            return cbBirthcert.Checked &&
+                   cbGoodmoral.Checked &&
+                   cbTOR.Checked;
+        }
+
+        private string GetMissingRequirements()
+        {
+            var missing = new List<string>();
+
+            if (!cbBirthcert.Checked) missing.Add("Birth Certificate");
+            if (!cbGoodmoral.Checked) missing.Add("Good Moral");
+            if (!cbTOR.Checked) missing.Add("Transcript of Records");
+
+            return string.Join(", ", missing);
+        }
+
+        // Returns true if saving may continue
+        private bool ValidateRequirements()
+        {
+            if (AreAllRequirementsComplete())
+                return true;
+
+            if (cbTofollow.Checked)
+                return true; // student promised to submit the rest later
+
+            MessageBox.Show(
+                $"The following requirements are missing:\n\n{GetMissingRequirements()}\n\n" +
+                "Submit them, or tick \"To Follow\" if the student will bring them later.",
+                "Requirements Missing",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Warning);
+
+            return false;
+        }
+
+        private void ClearRequirements()
+        {
+            cbBirthcert.Checked = false;
+            cbGoodmoral.Checked = false;
+            cbTOR.Checked = false;
+            cbTofollow.Checked = false;
+            cbTofollow.Enabled = true;
+        }
     }
 }

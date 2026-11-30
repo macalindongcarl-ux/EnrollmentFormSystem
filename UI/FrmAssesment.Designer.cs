@@ -61,6 +61,11 @@
             txtSearch = new TextBox();
             lblSearch = new Label();
             lblAssessmentRecordsHeader = new Label();
+            cbTOR = new CheckBox();
+            cbGoodmoral = new CheckBox();
+            cbBirthcert = new CheckBox();
+            cbTofollow = new CheckBox();
+            label1 = new Label();
             pnlAssessmentDetails.SuspendLayout();
             pnlAssessmentRecords.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvAssessments).BeginInit();
@@ -91,6 +96,11 @@
             // 
             pnlAssessmentDetails.BackColor = Color.White;
             pnlAssessmentDetails.BorderStyle = BorderStyle.FixedSingle;
+            pnlAssessmentDetails.Controls.Add(label1);
+            pnlAssessmentDetails.Controls.Add(cbTofollow);
+            pnlAssessmentDetails.Controls.Add(cbBirthcert);
+            pnlAssessmentDetails.Controls.Add(cbGoodmoral);
+            pnlAssessmentDetails.Controls.Add(cbTOR);
             pnlAssessmentDetails.Controls.Add(lstStudentSuggestions);
             pnlAssessmentDetails.Controls.Add(btnClearAssessment);
             pnlAssessmentDetails.Controls.Add(btnDeleteAssessment);
@@ -473,6 +483,60 @@
             lblAssessmentRecordsHeader.TabIndex = 0;
             lblAssessmentRecordsHeader.Text = "Assessment Records";
             // 
+            // cbTOR
+            // 
+            cbTOR.AutoSize = true;
+            cbTOR.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            cbTOR.Location = new Point(770, 279);
+            cbTOR.Name = "cbTOR";
+            cbTOR.Size = new Size(215, 32);
+            cbTOR.TabIndex = 23;
+            cbTOR.Text = "Transcript of Records";
+            cbTOR.UseVisualStyleBackColor = true;
+            // 
+            // cbGoodmoral
+            // 
+            cbGoodmoral.AutoSize = true;
+            cbGoodmoral.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            cbGoodmoral.Location = new Point(991, 279);
+            cbGoodmoral.Name = "cbGoodmoral";
+            cbGoodmoral.Size = new Size(141, 32);
+            cbGoodmoral.TabIndex = 24;
+            cbGoodmoral.Text = "Good Moral";
+            cbGoodmoral.UseVisualStyleBackColor = true;
+            // 
+            // cbBirthcert
+            // 
+            cbBirthcert.AutoSize = true;
+            cbBirthcert.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            cbBirthcert.Location = new Point(1149, 279);
+            cbBirthcert.Name = "cbBirthcert";
+            cbBirthcert.Size = new Size(168, 32);
+            cbBirthcert.TabIndex = 25;
+            cbBirthcert.Text = "Birth Certificate";
+            cbBirthcert.UseVisualStyleBackColor = true;
+            // 
+            // cbTofollow
+            // 
+            cbTofollow.AutoSize = true;
+            cbTofollow.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            cbTofollow.Location = new Point(1323, 279);
+            cbTofollow.Name = "cbTofollow";
+            cbTofollow.Size = new Size(244, 32);
+            cbTofollow.TabIndex = 26;
+            cbTofollow.Text = "Requirements(To follow)";
+            cbTofollow.UseVisualStyleBackColor = true;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 16F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(779, 233);
+            label1.Name = "label1";
+            label1.Size = new Size(195, 37);
+            label1.TabIndex = 27;
+            label1.Text = "Requirements";
+            // 
             // FrmAssesment
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -531,5 +595,10 @@
         private TextBox txtSearch;
         private Button btnSearch;
         private DataGridView dgvAssessments;
+        private CheckBox cbBirthcert;
+        private CheckBox cbGoodmoral;
+        private CheckBox cbTOR;
+        private Label label1;
+        private CheckBox cbTofollow;
     }
 }

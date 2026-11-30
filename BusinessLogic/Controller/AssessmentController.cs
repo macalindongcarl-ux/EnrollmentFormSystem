@@ -102,9 +102,9 @@ namespace BusinessLogic.Controller
                 return false;
             }
 
-            if (assessment.EnrollmentID <= 0)
+            if (assessment.StudentID <= 0)
             {
-                errorMessage = "Please select an enrolled student.";
+                errorMessage = "Please select a student.";
                 return false;
             }
 
