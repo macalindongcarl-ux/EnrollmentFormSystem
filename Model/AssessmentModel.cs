@@ -5,7 +5,7 @@ namespace Model
     public class AssessmentModel
     {
         public int AssessmentID { get; set; }
-        public int EnrollmentID { get; set; }
+        public int? EnrollmentID { get; set; }
         public int StudentID { get; set; }
         public string StudentNumber { get; set; }
         public string StudentName { get; set; }
